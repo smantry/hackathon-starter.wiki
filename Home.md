@@ -1,3 +1,7 @@
 # Welcome to the hackathon2020-starter wiki!
 
-Here you can find the agenda for our first hackathon!
+Here you can find the [agenda](https://github.com/speisekammer/hackathon2020-starter/wiki/Agenda) for our first hackathon.
+
+Please fork this repository to start working on the codebase in your team during the hackathon.
+
+Have fun!
