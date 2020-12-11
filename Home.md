@@ -4,4 +4,13 @@ Here you can find the [agenda](https://github.com/speisekammer/hackathon2020-sta
 
 Please fork this repository to start working on the codebase in your team during the hackathon.
 
+## Links
+
+### Townhall with Video in Discord
+
+https://discord.gg/UVFbbv95GJ
+
+### Text Chat in Discord
+https://discord.gg/EuwEa2WVnf
+
 Have fun!
